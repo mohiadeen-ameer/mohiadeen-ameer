@@ -6,6 +6,7 @@
   <a href="https://www.linkedin.com/in/mohiadeen-ameer/"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>
   <a href="https://medium.com/@mohiadeen-ameer"><img src="./assets/btn-medium.svg" height="36" alt="Medium" /></a>
   <a href="https://mohiadeen-ameer.github.io/Resume.pdf"><img src="./assets/btn-resume.svg" height="36" alt="Resume" /></a>
+  <a href="https://mohiadeen-ameer.github.io/blogs/"><img src="./assets/btn-blog.svg" height="36" alt="Blog" /></a>
 </p>
 
 <br/>
