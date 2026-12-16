@@ -29,12 +29,23 @@ I care about the unglamorous parts that make platforms trustworthy: clean servic
 
 <br/>
 
-## `> featured work`
+## `> white papers`
 
-<p align="center">
-  <a href="https://dl.dell.com/content/manual4185069-visualizing-openmanage-enterprise-alerts-and-telemetry-in-grafana-through-kafka.pdf?language=en-us"><img src="./assets/featured/whitepaper.svg" width="49%" alt="Dell whitepaper: Visualizing OpenManage Enterprise Alerts and Telemetry in Grafana through Kafka" /></a>
-  <a href="https://github.com/mohiadeen-ameer/OpenManage-Enterprise/tree/main/Kafka"><img src="./assets/featured/kafka-project.svg" width="49%" alt="Open-source OpenManage Enterprise to Kafka to Grafana reference implementation" /></a>
-</p>
+Dell OpenManage documentation and solution guides:
+
+- [Visualize Alerts and Telemetry in Grafana Through Kafka Using Dell OpenManage Rack Scale](https://dl.dell.com/content/manual24914345-visualize-alerts-and-telemetry-in-grafana-through-kafka-using-dell-openmanage-rack-scale.pdf?language=en-us)
+- [Job Orchestration and Scheduling in Dell OpenManage Rack Scale](https://dl.dell.com/content/manual1763726-job-orchestration-and-scheduling-in-dell-openmanage-rack-scale.pdf?language=en-us)
+- [Stream Data to Kafka with Data Export in Dell OpenManage Rack Scale](https://dl.dell.com/content/manual26929775-stream-data-to-kafka-with-data-export-in-dell-openmanage-rack-scale-omrs.pdf?language=en-us)
+
+<br/>
+
+## `> featured work at Dell`
+
+- [OpenManage Enterprise — Kafka integration](https://github.com/mohiadeen-ameer/OpenManage-Enterprise/tree/main/Kafka)  
+  Reference implementation for streaming OpenManage Enterprise data through Kafka to Grafana.
+
+- [OpenManage Rack Scale](https://github.com/dell/OpenManage-RackScale)  
+  Dell's public repository for OpenManage Rack Scale resources and examples.
 
 <br/>
 
