@@ -36,6 +36,7 @@ Dell OpenManage documentation and solution guides:
 - [Visualize Alerts and Telemetry in Grafana Through Kafka Using Dell OpenManage Rack Scale](https://dl.dell.com/content/manual24914345-visualize-alerts-and-telemetry-in-grafana-through-kafka-using-dell-openmanage-rack-scale.pdf?language=en-us)
 - [Job Orchestration and Scheduling in Dell OpenManage Rack Scale](https://dl.dell.com/content/manual1763726-job-orchestration-and-scheduling-in-dell-openmanage-rack-scale.pdf?language=en-us)
 - [Stream Data to Kafka with Data Export in Dell OpenManage Rack Scale](https://dl.dell.com/content/manual26929775-stream-data-to-kafka-with-data-export-in-dell-openmanage-rack-scale-omrs.pdf?language=en-us)
+- [Visualizing OpenManage Enterprise Alerts and Telemetry in Grafana Through Kafka](https://dl.dell.com/content/manual4185069-visualizing-openmanage-enterprise-alerts-and-telemetry-in-grafana-through-kafka.pdf?language=en-us)
 
 <br/>
 
