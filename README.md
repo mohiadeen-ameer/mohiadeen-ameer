@@ -11,11 +11,6 @@
 
 <br/>
 
-<p align="center">
-  <img src="./assets/impact.svg" width="100%" alt="Impact: 14+ years, 10K concurrent jobs in production, ~100K servers managed, 96% faster critical reports, $900K support cost saved per year" />
-</p>
-
-<br/>
 
 ## `> about`
 
