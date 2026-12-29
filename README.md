@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohiadeen-ameer/" target="_blank"><img src="./assets/header.svg" width="100%" alt="Mohiadeen Ameer — Principal Software Engineer, Dell Technologies" /></a>
+  <a href="https://www.linkedin.com/in/mohiadeen-ameer/" target="_blank" rel="noopener noreferrer"><img src="./assets/header.svg" width="100%" alt="Mohiadeen Ameer — Principal Software Engineer, Dell Technologies" /></a>
 </p>
 
 <p align="center">
