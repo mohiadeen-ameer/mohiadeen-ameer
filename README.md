@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Mohiadeen Ameer — Principal Software Engineer, Dell Technologies" />
+  <a href="https://www.linkedin.com/in/mohiadeen-ameer/" target="_blank"><img src="./assets/header.svg" width="100%" alt="Mohiadeen Ameer — Principal Software Engineer, Dell Technologies" /></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ I'm a **Principal Software Engineer at Dell Technologies** with 14 years of buil
 I care about the unglamorous parts that make platforms trustworthy: clean service boundaries, failure handling, secrets management, and systems that are easy to operate at 3 a.m.
 
 <p align="center">
-  <img src="./assets/focus.svg" width="100%" alt="Focus areas: distributed systems, platform and infrastructure, technical leadership" />
+  <a href="https://www.linkedin.com/in/mohiadeen-ameer/" target="_blank"><img src="./assets/focus.svg" width="100%" alt="Focus areas: distributed systems, platform and infrastructure, technical leadership" /></a>
 </p>
 
 <br/>
